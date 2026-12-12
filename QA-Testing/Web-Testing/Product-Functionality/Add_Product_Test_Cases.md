@@ -241,41 +241,31 @@
 
 Status: FAIL – Image display issue.
 
-4. Bugs / Issues Found
+### 4. Bugs / Issues Found
 
-BUG001 – Product Can Be Created Without Price
+### BUG001 – Product Can Be Created Without Price
 
 Related Test Case: TC011
-
 Issue: Product was created even though the Price field was empty.
-
 Expected: Product creation should be prevented if Price is mandatory.
-
 Actual: Product was created without Price.
-
 Status: Failed
-
 Priority: To be confirmed based on business requirements.
 
-BUG002 – Uploaded Product Image Not Displayed
+### BUG002 – Uploaded Product Image Not Displayed
 
 Related Test Cases: TC001 and TC018
-
 Issue: Uploaded product image is not displayed after product creation.
-
 Expected: Uploaded image should be displayed with the product.
-
 Actual: Product was created, but the image was not displayed.
-
 Status: Failed
 
 Developer Update: Issue has already been reported. Developer is working on it.
 
-5. Final Test Summary
-
+### 5. Final Test Summary
 Total test cases executed: 18
-
 Passed: 16
 Failed: 2
-Not executed: 0
+Test Execution Status: Completed
+
 Conclusion: Most Add Product scenarios passed. Two issues were identified: the application allows product creation without Price, and uploaded product images are not displayed. The image issue has been reported to the developer and is being worked on.
