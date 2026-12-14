@@ -1,0 +1,30 @@
+**Bug: Customer Phone Number Accepts Alphabetic Characters**
+
+**Module:** Customers – Add/Edit Customer
+
+**Issue:** The phone number field accepts alphabetic characters and allows customer records to be saved with invalid phone numbers.
+
+**Reproduction Steps:**
+1. Log in to Olgax POS.
+2. Navigate to the Customers module.
+3. Click on Add Customer.
+4. Enter a customer name.
+5. Enter alphabetic characters (e.g., ABCXYZ) in the Phone Number field.
+6. Click Save.
+7. Observe the result.
+
+**Actual Result:**
+- The phone number field accepts alphabetic characters.
+- The customer record is saved successfully.
+- No validation message or warning is displayed.
+
+**Expected Result:**
+- The phone number field should reject alphabetic characters.
+- Only valid phone number formats should be accepted.
+- The system should display a validation message when an invalid phone number is entered.
+
+**Suggested Validation Message:**
+
+"Please enter a valid phone number."
+
+<img width="939" height="335" alt="customer issue-2" src="https://github.com/user-attachments/assets/d24a3345-f909-4bcf-b471-b81a0b9981e3" />
