@@ -1,0 +1,28 @@
+Bug: Loyalty Points Are Not Deducted After Refund
+
+Module: POS – Sales / Customers – Loyalty Points
+
+Issue: When a customer purchases products and earns loyalty points, the points remain in their account even after the corresponding sale is refunded.
+
+Reproduction Steps:
+
+Log in to Olgax POS.
+Navigate to the POS module.
+Select a customer.
+Add 2 coffees to the cart, with a total amount of $20.
+Complete the purchase successfully.
+Navigate to the customer profile and verify that 20 loyalty points have been added.
+Navigate to Sales or the sales history.
+Locate the same transaction and process a refund.
+Return to the customer profile.
+Check the loyalty points balance.
+Actual Result:
+
+The customer receives 20 loyalty points after purchasing 2 coffees for $20.
+After refunding the transaction, the 20 loyalty points remain in the customer's account.
+The system does not automatically deduct or reverse the earned points.
+Expected Result:
+
+When a sale is refunded, the loyalty points earned from that transaction should be reversed.
+The customer's loyalty points balance should be updated accordingly.
+The system should maintain an accurate loyalty points transaction history.
